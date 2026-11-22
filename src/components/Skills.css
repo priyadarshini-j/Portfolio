@@ -1,0 +1,119 @@
+.skills {
+    padding: 100px 5% 80px;
+    background: radial-gradient(circle at 90% 30%, rgba(129, 140, 248, 0.12), transparent 32%), var(--bg);
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.skill-card {
+    padding: 30px;
+    border-radius: 20px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    backdrop-filter: blur(12px);
+    transition: transform 0.3s, border-color 0.3s, box-shadow 0.3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-8px);
+    border-color: rgba(56, 189, 248, 0.6);
+    box-shadow: 0 16px 40px rgba(37, 99, 235, 0.15);
+}
+
+.skill-icon {
+    width: 54px;
+    height: 54px;
+    display: grid;
+    place-items: center;
+    margin-bottom: 18px;
+    border-radius: 16px;
+    font-weight: 800;
+    font-size: 17px;
+    color: #7dd3fc;
+    background: rgba(56, 189, 248, 0.1);
+    border: 1px solid rgba(56, 189, 248, 0.25);
+}
+
+.skill-card h3 {
+    margin: 0 0 16px;
+    font-size: 20px;
+}
+
+.skill-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+}
+
+.skill-tags span {
+    padding: 7px 14px;
+    border-radius: 999px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #cbd5e1;
+    background: rgba(129, 140, 248, 0.12);
+    border: 1px solid rgba(129, 140, 248, 0.25);
+    transition: background 0.25s, color 0.25s;
+}
+
+.skill-tags span:hover {
+    color: #0b1120;
+    background: #38bdf8;
+}
+
+.skill-marquee {
+    margin: 70px -5% 0;
+    overflow: hidden;
+    white-space: nowrap;
+    padding: 18px 0;
+    border-block: 1px solid var(--border);
+    background: rgba(17, 27, 53, 0.5);
+    mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent);
+    -webkit-mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent);
+}
+
+.skill-track {
+    display: inline-flex;
+    animation: marquee 30s linear infinite;
+}
+
+.skill-track span {
+    padding: 0 28px;
+    font-size: 22px;
+    font-weight: 800;
+    color: transparent;
+    -webkit-text-stroke: 1px rgba(125, 211, 252, 0.7);
+}
+
+.skill-track span::after {
+    content: "✦";
+    margin-left: 56px;
+    -webkit-text-stroke: 0;
+    color: #818cf8;
+}
+
+@keyframes marquee {
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+@media (max-width: 900px) {
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .skill-track {
+        animation: none;
+    }
+
+    .skill-card {
+        transition: none;
+    }
+}
