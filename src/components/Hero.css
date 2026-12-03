@@ -164,6 +164,12 @@
   animation: up 0.9s 0.55s both;
 }
 
+.resume-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
 .btn {
   display: inline-block;
   padding: 13px 26px;
@@ -199,6 +205,25 @@
   border-color: rgba(56, 189, 248, 0.6);
 }
 
+.btn-icon {
+  display: inline-flex;
+  width: 46px;
+  height: 46px;
+  padding: 0;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-icon svg {
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.8;
+}
+
 .hero-social {
   display: flex;
   gap: 22px;
@@ -206,15 +231,29 @@
 }
 
 .hero-social a {
+  display: inline-flex;
+  width: 42px;
+  height: 42px;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  background: var(--card);
   color: #94a3b8;
-  font-size: 14px;
-  font-weight: 600;
   text-decoration: none;
-  transition: color 0.25s;
+  transition: color 0.25s, border-color 0.25s, transform 0.25s;
+}
+
+.hero-social svg {
+  width: 20px;
+  height: 20px;
+  fill: currentColor;
 }
 
 .hero-social a:hover {
   color: #7dd3fc;
+  border-color: rgba(56, 189, 248, 0.6);
+  transform: translateY(-3px);
 }
 
 /* profile photo: morphing blob, spinning gradient ring, glow and floating chips */
@@ -268,16 +307,12 @@
 }
 
 @keyframes morph {
-
-  0%,
-  100% {
+  0%, 100% {
     border-radius: 60% 40% 55% 45% / 55% 45% 55% 45%;
   }
-
   33% {
     border-radius: 45% 55% 40% 60% / 60% 40% 60% 40%;
   }
-
   66% {
     border-radius: 55% 45% 60% 40% / 45% 60% 40% 55%;
   }

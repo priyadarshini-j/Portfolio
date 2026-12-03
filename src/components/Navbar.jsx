@@ -64,9 +64,10 @@ function Navbar() {
           <a
             className="nav-resume"
             href={profile.resume}
-            download="Priyadharshini_J_Resume.pdf"
+            target="_blank"
+            rel="noreferrer"
           >
-            Resume
+            View Resume
           </a>
         </nav>
 

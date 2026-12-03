@@ -18,7 +18,7 @@ export const roles = [
 export const stats = [
   { value: "8.17", label: "CGPA" },
   { value: "2", label: "Internships" },
-  { value: "3", label: "Projects" },
+  { value: "7", label: "Projects" },
   { value: "6", label: "Certifications" },
 ];
 
@@ -59,6 +59,32 @@ export const projects = [
     desc: "A property rental web app with property listings, booking features and a responsive UI.",
     tech: ["HTML", "CSS", "JavaScript"],
     repo: "https://github.com/priyadarshini-j",
+    live:"https://house-rental-system-e6ra.onrender.com",
+  },
+  {
+    title: "Student Marks Board",
+    desc: "A responsive academic management app for student records with marks calculation, pass/fail status, topper sorting and printable report cards.",
+    tech: ["React", "TypeScript", "Redux Toolkit", "Tailwind CSS", "JSON Server"],
+    repo: "https://github.com/priyadarshini-j/students-marks-board.git",
+    live: "https://students-marks-bwil.onrender.com",
+  },
+  {
+    title: "Student Management System",
+    desc: "A React student management app with CRUD operations, grade and gender filters, name search, and JSON Server data persistence.",
+    tech: ["React", "JavaScript", "CSS", "JSON Server", "Vite"],
+    repo: "https://github.com/priyadarshini-j/student-management-system.git",
+  },
+  {
+    title: "Movie Hub",
+    desc: "A movie discovery application with trending content, search, movie details, favorites and a responsive carousel-based interface.",
+    tech: ["React", "JavaScript", "React Router", "Material UI", "Axios"],
+    repo: "https://github.com/priyadarshini-j/Movie_Hub.git",
+  },
+  {
+    title: "Visitor Pass Management System",
+    desc: "A visitor management application with authentication, dashboards, visitor and employee records, and reporting features.",
+    tech: ["React", "JavaScript", "Material UI", "React Router", "Axios"],
+    repo: "https://github.com/priyadarshini-j/visitor-pass-management-system.git",
   },
 ];
 
