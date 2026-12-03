@@ -26,17 +26,22 @@ export const skillGroups = [
   {
     title: "Frontend",
     icon: "</>",
-    items: ["HTML", "CSS", "JavaScript", "React JS", "Bootstrap", "Material UI"],
+    items: ["HTML", "CSS", "JavaScript", "TypeScript", "React JS", "Bootstrap", "Material UI"],
   },
   {
     title: "Backend",
     icon: "{ }",
-    items: ["Node.js","Express.js"],
+    items: ["Node.js", "Express.js", "Java"],
   },
   {
     title: "Database",
     icon: "DB",
     items: ["MySQL", "RDBMS"],
+  },
+  {
+    title: "Tools",
+    icon: "⚙",
+    items: ["GitHub", "Postman", "Git", "Visual Studio Code", "MySQL Workbench"],
   },
 ];
 export const projects = [
