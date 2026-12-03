@@ -18,7 +18,7 @@ export const roles = [
 export const stats = [
   { value: "8.17", label: "CGPA" },
   { value: "2", label: "Internships" },
-  { value: "7", label: "Projects" },
+  { value: "8", label: "Projects" },
   { value: "6", label: "Certifications" },
 ];
 
@@ -90,6 +90,13 @@ export const projects = [
     desc: "A visitor management application with authentication, dashboards, visitor and employee records, and reporting features.",
     tech: ["React", "JavaScript", "Material UI", "React Router", "Axios"],
     repo: "https://github.com/priyadarshini-j/visitor-pass-management-system.git",
+  },
+  {
+    title: "Weather Prediction",
+    desc: "A weather lookup app that searches by city and displays current conditions, temperature, and daily highs and lows.",
+    tech: ["HTML", "CSS", "JavaScript", "OpenWeatherMap API"],
+    repo: "https://github.com/priyadarshini-j/PRODIGY_WD_02.git",
+    live: "https://weather-predict-3mh8.onrender.com",
   },
 ];
 
