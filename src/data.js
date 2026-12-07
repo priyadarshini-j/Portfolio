@@ -78,6 +78,7 @@ export const projects = [
     desc: "A React student management app with CRUD operations, grade and gender filters, name search, and JSON Server data persistence.",
     tech: ["React", "JavaScript", "CSS", "JSON Server", "Vite"],
     repo: "https://github.com/priyadarshini-j/student-management-system.git",
+    live: "https://student-management-system1-l4xa.onrender.com",
   },
   {
     title: "Movie Hub",
