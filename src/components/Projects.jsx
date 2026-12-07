@@ -23,6 +23,7 @@ function Card({ p, i }) {
   return (
     <div className="project-slot reveal" style={{ animationDelay: `${i * 120}ms` }}>
       <article className="project-card" ref={ref} onMouseMove={move} onMouseLeave={leave}>
+        {p.image && <img className="project-image" src={p.image} alt={`${p.title} banner`} />}
         <div className="project-top">
           <span className="project-num">0{i + 1}</span>
           <a href={p.repo} target="_blank" rel="noreferrer" className="project-link" aria-label={`${p.title} on GitHub`}>

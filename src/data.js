@@ -48,6 +48,7 @@ export const projects = [
   {
     title: "Food App",
     desc: "A responsive food ordering app built with React. It has search, category-based filtering and cart management with Context API.",
+    image: "/food_banner.png",
     tech: ["HTML", "CSS", "JavaScript", "ReactJS"],
     repo: "https://github.com/priyadarshini-j",
     live: "https://regal-pony-803477.netlify.app/",
@@ -55,6 +56,7 @@ export const projects = [
   {
     title: "Toy Store",
     desc: "An e-commerce application with a product catalog, wishlist, cart management and role-based dashboards.",
+    image: "/toyshop.png",
     tech: ["ReactJS", "Java", "Spring Boot", "MySQL"],
     repo: "https://github.com/priyadarshini-j",
     live: "https://priyatoyshop.netlify.app",
@@ -62,6 +64,7 @@ export const projects = [
   {
     title: "House Rental System",
     desc: "A property rental web app with property listings, booking features and a responsive UI.",
+    image: "/houseRent.webp",
     tech: ["HTML", "CSS", "JavaScript"],
     repo: "https://github.com/priyadarshini-j",
     live: "https://house-rental-system-e6ra.onrender.com",
@@ -69,6 +72,7 @@ export const projects = [
   {
     title: "Student Marks Board",
     desc: "A responsive academic management app for student records with marks calculation, pass/fail status, topper sorting and printable report cards.",
+    image: "/studentMarks.webp",
     tech: ["React", "TypeScript", "Redux Toolkit", "Tailwind CSS", "JSON Server"],
     repo: "https://github.com/priyadarshini-j/students-marks-board.git",
     live: "https://students-marks-bwil.onrender.com",
