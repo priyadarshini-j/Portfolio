@@ -12,7 +12,7 @@ export const roles = [
   "Full Stack Developer",
   "React Developer",
   "Computer Science Student",
-  
+
 ];
 
 export const stats = [
@@ -50,7 +50,7 @@ export const projects = [
     desc: "A responsive food ordering app built with React. It has search, category-based filtering and cart management with Context API.",
     tech: ["HTML", "CSS", "JavaScript", "ReactJS"],
     repo: "https://github.com/priyadarshini-j",
-    live:"https://regal-pony-803477.netlify.app/",
+    live: "https://regal-pony-803477.netlify.app/",
   },
   {
     title: "Toy Store",
@@ -64,7 +64,7 @@ export const projects = [
     desc: "A property rental web app with property listings, booking features and a responsive UI.",
     tech: ["HTML", "CSS", "JavaScript"],
     repo: "https://github.com/priyadarshini-j",
-    live:"https://house-rental-system-e6ra.onrender.com",
+    live: "https://house-rental-system-e6ra.onrender.com",
   },
   {
     title: "Student Marks Board",
@@ -84,6 +84,7 @@ export const projects = [
     desc: "A movie discovery application with trending content, search, movie details, favorites and a responsive carousel-based interface.",
     tech: ["React", "JavaScript", "React Router", "Material UI", "Axios"],
     repo: "https://github.com/priyadarshini-j/Movie_Hub.git",
+    live: "https://movie-hub-vqvl.onrender.com",
   },
   {
     title: "Visitor Pass Management System",
